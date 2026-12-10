@@ -6,6 +6,14 @@ End-to-end data analysis project completed during practical training at **Primeo
 * **Microsoft Excel:** Data cleaning, preparation, and structuring (`Dataset.xlsx`)
 * **SQL:** Querying and extracting business insights (`SQLQuery10.sql`)
 * **Power BI:** Data modeling, DAX calculations, and interactive reporting (`Final Business Insights Report.pbix`)
+* ## Key Highlights & KPIs
+* **Total Sales:** `13M`
+* **Total Profit:** `1.47M`
+* **Total Orders:** `25.028K`
+* **Average Discount:** `0.14`
+* **Core Categories Analyzed:** `Furniture`, `Office Supplies`, and `Technology`
+* **Business Insights:** Highlighted sales and profit performance across categories, regions/markets, top products, and customer segments to support data-driven decisions.
+*
 
 ## Dashboard Preview
 
