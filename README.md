@@ -16,7 +16,8 @@ End-to-end data analysis project completed during practical training at **Primeo
 ![Dashboard View 2](Screenshot%202026-12-08%20173445.png)
 
 ### Dashboard View 3
-![Dashboard View 3](Screenshot%202026-12-08%20173324.png)
+![Dashboard View 3]<img width="1002" height="610" alt="image" src="https://github.com/user-attachments/assets/089557ed-75a3-474d-b7ad-d9eff8c6938f" />
+
 
 ## Project Files
 * `Dataset.xlsx` — Dataset file
